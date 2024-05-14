@@ -34,11 +34,11 @@ Modern Health Insurance policies that incorporate telemedicine offer numerous ad
 ![](https://www.dailyexpertnews.com/wp-content/uploads/2024/05/QXJU7.webp)
 
 ### The Role of the Government in Encouraging the Use of Digital Health
-●The development of digital health and its incorporation into the Health Insurance sector is greatly aided by the Indian government. 
-●The goal of programs like the National Digital Health Mission (NDHM) is to link patients, insurance companies, and healthcare providers in a digital health ecosystem. 
-●The efficient provision of healthcare services would be enhanced by this unified digital platform, which will also permit the safe interchange of medical records and telemedicine. 
-●The government may promote the uptake of digital health technology and foster innovation in the Health Insurance industry by establishing a favourable regulatory environment and making investments in digital health infrastructure. 
-●Public-private partnerships can also aid in the creation of digital health solutions customized to the particular requirements of the Indian population. 
+* The development of digital health and its incorporation into the Health Insurance sector is greatly aided by the Indian government. 
+* The goal of programs like the National Digital Health Mission (NDHM) is to link patients, insurance companies, and healthcare providers in a digital health ecosystem. 
+* The efficient provision of healthcare services would be enhanced by this unified digital platform, which will also permit the safe interchange of medical records and telemedicine. 
+* The government may promote the uptake of digital health technology and foster innovation in the Health Insurance industry by establishing a favourable regulatory environment and making investments in digital health infrastructure. 
+* Public-private partnerships can also aid in the creation of digital health solutions customized to the particular requirements of the Indian population. 
 
 ### New Technologies and Health Insurance: Encouraging Better Living in India
 ●New technologies give Health Insurance companies in India new ways to encourage better living, including wearables, smartphone apps, and data analytics. 
