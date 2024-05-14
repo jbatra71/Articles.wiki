@@ -33,3 +33,4 @@ Modern Health Insurance policies that incorporate telemedicine offer numerous ad
 ●**Continual Care:** By allowing people to consult with their usual healthcare practitioners even when they are not physically present, telemedicine promotes continuity of care. This promotes a steady patient-provider rapport.
 
 ![](https://paste.pics/QXINE)
+![Use of Digital Health](https://paste.pics/QXINE)
