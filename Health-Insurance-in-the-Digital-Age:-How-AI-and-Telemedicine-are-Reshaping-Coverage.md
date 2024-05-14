@@ -14,7 +14,7 @@ Today, the majority of insurers provide customer service through chatbots and vi
 Fraud detection is one of the most notable applications of artificial intelligence. In India, claims are vulnerable to fraud since documents might be falsified or contain inaccurate information. Artificial Intelligence (AI) is being used to examine vast volumes of data and spot patterns that point to fraudulent events or actions. 
 
 Artificial intelligence is replacing fraud detectives since it's more efficient and takes less time to identify and unlock fraud patterns. The amount of data determines how long it takes a typical human to analyze; the more data, the longer it would take. However, data analysis using artificial intelligence is faster and more effective.
-![](https://paste.pics/b0c7c05e7a47d71c4dfad218fab11adb)
+![Health](https://drive.google.com/file/d/1liC8zWqrqQdq7uJLwJMEXk6dV7bU6oDD/view?usp=sharing)
 
 ### Comprehending Telemedicine: A Revolution in the Provision of Healthcare
 Telemedicine, often known as telehealth, is the umbrella term for a variety of services that make it possible for people to get medical care from a distance. Digital prescriptions, remote vital sign monitoring, electronic health data sharing, and virtual doctor consultations are a few examples of this. The fundamental idea of telemedicine is to reduce the distance between patients and medical professionals, thereby increasing access to high-quality care, especially in situations when physical presence may be difficult.
